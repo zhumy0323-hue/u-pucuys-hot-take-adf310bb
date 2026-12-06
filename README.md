@@ -7,7 +7,6 @@
 ## What this entry is
 
 One unhedged sentence, my most controversial but real take on AI coding
-agents: never accept the first draft. Make the agent rewrite from the diff,
-because its first pass optimizes for looking finished, not for being right.
-The entry itself is just that one sentence: no title, no explanation, nothing
-else.
+agents: the agent writes the code, and the senior engineer is left reviewing
+code nobody wrote and nobody fully understands. The entry itself is just
+that one sentence: no title, no explanation, nothing else.
